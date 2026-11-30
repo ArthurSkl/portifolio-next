@@ -10,13 +10,13 @@ export const profile = {
   github: "https://github.com/ArthurSkl",
   portfolio: "https://portifolio-next-flax.vercel.app",
   summary:
-    "Engenheiro de Software (Estácio), Pós-graduando Lato Sensu em Testes Ágeis e Automação de Qualidade de Software (QA) e Técnico em Desenvolvimento de Sistemas pelo SENAC. Com mais de 2 anos de experiência profissional como Desenvolvedor Full Stack na Multlab e atuação contínua em projetos de engenharia e qualidade, desenvolvo aplicações completas com React, Next.js, Node.js e PostgreSQL e estruturo suítes de testes automatizados em 3 camadas (unitários, API e E2E com Cypress e Selenium) integradas em pipelines de CI/CD.",
+    "Engenheiro de Software (Estácio), Pós-graduando Lato Sensu em Testes Ágeis e Automação de Qualidade de Software (QA) pela UniCesumar e Técnico em Desenvolvimento de Sistemas pelo SENAC (1.200h). Com 2 anos e 2 meses de experiência profissional remota como Desenvolvedor Full Stack na Multlab e atuação contínua em projetos de engenharia desde 06/2024, desenvolvo aplicações completas com React, Next.js, TypeScript, Node.js e PostgreSQL e estruturo suítes de testes automatizados (Vitest, node:test, Supertest, Playwright, Cypress e Selenium) integradas em pipelines de CI/CD.",
   facts: [
     { label: "Localização", value: "Campo Grande - MS, Brasil (Remoto / Híbrido / Presencial)" },
-    { label: "Experiência", value: "+2 anos em Desenvolvimento Full Stack, Sustentação & QA" },
+    { label: "Experiência", value: "2+ anos em Desenvolvimento Full Stack, Sustentação & QA" },
     {
       label: "Pós-Graduação",
-      value: "Lato Sensu em Testes Ágeis e Automação de Qualidade de Software (QA)",
+      value: "Lato Sensu em Testes Ágeis e Automação de Qualidade de Software (QA) — UniCesumar",
     },
     {
       label: "Graduação",
@@ -24,7 +24,7 @@ export const profile = {
     },
     {
       label: "Formação Técnica",
-      value: "Técnico em Desenvolvimento de Sistemas — SENAC (Fev/2024)",
+      value: "Técnico em Desenvolvimento de Sistemas — SENAC MS (Abr/2024 • 1.200h)",
     },
     { label: "Foco atual", value: "Desenvolvimento Full Stack & Automação de Testes (QA)" },
   ],
@@ -67,8 +67,8 @@ export const certifications: Certification[] = [
     url: "https://certificado.estacio.br/394d0c4558a80fe319f3368",
   },
   {
-    title: "AI-900 — Fundamentos de Inteligência Artificial no Microsoft Azure",
-    issuer: "Fundação Bradesco & Microsoft",
+    title: "AI-900 — Fundamentos de Inteligência Artificial no Microsoft Azure (Escola Virtual)",
+    issuer: "Fundação Bradesco",
     hours: "16h",
     credential: "D64A305D-9B4A-44C4-99E2-8FF2F8C3F445",
   },
@@ -78,8 +78,8 @@ export const certifications: Certification[] = [
     hours: "37h",
   },
   {
-    title: "Especialista em Mapeamento de Processos de Negócios (BPM) & Administração de BD",
-    issuer: "Udemy / Fundação Bradesco",
+    title: "Especialista em Mapeamento de Processos de Negócios (BPM)",
+    issuer: "Udemy",
     hours: "19h",
     url: "https://ude.my/UC-136dffac-dade-4fb9-b7b6-2020a4d58c8f",
   },
@@ -128,7 +128,7 @@ export const skillCategories: SkillCategory[] = [
   {
     icon: "tool",
     title: "DevOps, CI/CD & Métodos",
-    skills: ["Git & GitHub", "GitHub Actions (CI/CD)", "Scrum & Kanban", "BPM", "Troubleshooting"],
+    skills: ["Git & GitHub", "GitHub Actions (CI/CD)", "Docker", "Scrum & Kanban", "BPM", "Troubleshooting"],
   },
 ];
 
@@ -225,16 +225,16 @@ export const projects: Project[] = [
     code: "https://github.com/ArthurSkl/testes-automatizados-selenium-junit",
   },
   {
-    name: "ETG Senac",
+    name: "ETG Restaurante / ETG Senac",
     description:
-      "Sistema de gestão escolar para o SENAC Gastronomia, com controle de turmas, professores, perfis de acesso e relatórios.",
-    stack: ["PHP", "MySQL", "JavaScript"],
+      "Sistema web de gestão operacional para o SENAC Gastronomia em equipe de ~16 devs, com coordenação de merges na main, containerização Docker, deploy no Render e banco MySQL em nuvem (Aiven).",
+    stack: ["PHP", "MySQL", "JavaScript", "Docker"],
     highlights: [
-      "Gestão de turmas e docentes",
-      "Geração de relatórios gerenciais",
-      "Modelagem relacional em MySQL",
+      "Coordenação de merges e conflitos Git",
+      "Containerização Docker + MySQL Aiven",
+      "Checklists operacionais e relatórios",
     ],
-    code: "https://github.com/ArthurSkl/ETG-Senac",
+    code: "https://github.com/ArthurSkl/ETG-Restaurante",
   },
   {
     name: "Sistema de Controle de Equipamentos",
@@ -261,17 +261,17 @@ export type JourneyItem = {
 export const journey: JourneyItem[] = [
   {
     period: "Jun 2024 — Atual",
-    role: "Desenvolvedor Full Stack & Analista de QA (Automação de Testes)",
+    role: "Desenvolvedor Full Stack & Analista de QA (Projetos)",
     institution: "Projetos de Engenharia de Software & QA Automation",
     type: "work",
     description:
-      "Desenvolvimento de aplicações web full-stack (React, Next.js, Node.js, PostgreSQL) e implementação de arquiteturas de testes automatizados em 3 camadas (Unitários, API com Supertest e E2E com Cypress e Selenium) integradas em pipelines de CI/CD no GitHub Actions.",
-    tags: ["React", "Next.js", "Node.js", "PostgreSQL", "Cypress", "Selenium", "GitHub Actions"],
+      "Desenvolvimento de aplicações web full-stack (React, Next.js, TypeScript, Node.js, PostgreSQL RLS) e implementação de suítes de testes automatizados (Vitest, node:test, Supertest, Playwright, Cypress e Selenium) integradas em pipelines de CI/CD no GitHub Actions.",
+    tags: ["React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "Playwright", "Cypress", "Vitest"],
   },
   {
-    period: "2026 — Em andamento",
+    period: "Out 2026 — Em andamento",
     role: "Pós-Graduação Lato Sensu em Testes Ágeis e Automação de Qualidade de Software (QA)",
-    institution: "Especialização Acadêmica",
+    institution: "UniCesumar (360h)",
     type: "education",
     description:
       "Especialização focada em Engenharia de Qualidade em times ágeis, pirâmide de testes (Unit, API e E2E), automação contínua em CI/CD, gestão de defeitos e métricas de qualidade.",
@@ -292,17 +292,17 @@ export const journey: JourneyItem[] = [
     institution: "Universidade Estácio de Sá",
     type: "education",
     description:
-      "Formação superior com certificações intermediárias em Aplicação da Melhoria Contínua (330h), Programação e Modelagem de Sistemas (286h) e Gerência de Projetos de T.I. (198h).",
-    tags: ["Engenharia de Software", "Modelagem de Dados", "Métodos Ágeis", "Gestão de Projetos"],
+      "Formação superior com certificações intermediárias em Aplicação da Melhoria Contínua (330h), Programação e Modelagem de Sistemas (286h), Gerência de Projetos de T.I. (198h) e Gestão de Segurança da Informação (110h).",
+    tags: ["Engenharia de Software", "Modelagem de Dados", "Métodos Ágeis", "Segurança da Informação"],
   },
   {
-    period: "Out 2022 — Fev 2024 (Concluído)",
+    period: "Out 2022 — Abr 2024 (Concluído)",
     role: "Técnico em Desenvolvimento de Sistemas",
-    institution: "SENAC Brasil",
+    institution: "SENAC MS / Hub Academy (1.200h)",
     type: "education",
     description:
-      "Formação técnica prática em desenvolvimento web full-stack, banco de dados relacionais, engenharia de requisitos e desenvolvimento do sistema interno para o SENAC Gastronomia.",
-    tags: ["SENAC", "Full Stack", "PHP", "JavaScript", "MySQL"],
+      "Formação técnica prática (1.200h) com 108h dedicadas a testes (funcionalidade, usabilidade, carga e estrutural), 84h em operações de suporte ao usuário e projeto real em equipe para o SENAC Gastronomia.",
+    tags: ["SENAC", "Full Stack", "PHP", "JavaScript", "MySQL", "Testes & Suporte"],
   },
 ];
 
