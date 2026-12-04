@@ -10,7 +10,7 @@ export const profile = {
   github: "https://github.com/ArthurSkl",
   portfolio: "https://portifolio-next-flax.vercel.app",
   summary:
-    "Engenheiro de Software (Estácio), Pós-graduando Lato Sensu em Testes Ágeis e Automação de Qualidade de Software (QA) pela UniCesumar e Técnico em Desenvolvimento de Sistemas pelo SENAC (1.200h). Com 2 anos e 2 meses de experiência profissional remota como Desenvolvedor Full Stack na Multlab e atuação contínua em projetos de engenharia desde 06/2024, desenvolvo aplicações completas com React, Next.js, TypeScript, Node.js e PostgreSQL e estruturo suítes de testes automatizados (Vitest, node:test, Supertest, Playwright, Cypress e Selenium) integradas em pipelines de CI/CD.",
+    "Engenheiro de Software (Estácio), Pós-graduando Lato Sensu em Testes Ágeis e Automação de Qualidade de Software (QA) pela UniCesumar e Técnico em Desenvolvimento de Sistemas pelo SENAC (1.200h). Com 2 anos e 2 meses de experiência profissional remota como Desenvolvedor Full Stack na Multlab e atuação contínua em projetos de engenharia desde 06/2024, desenvolvo aplicações completas com React, Next.js, TypeScript, Node.js e PostgreSQL e estruturo suítes de testes automatizados (Vitest, node:test, Supertest, Playwright, Cypress, Grafana k6 e Selenium) integradas em pipelines de CI/CD.",
   facts: [
     { label: "Localização", value: "Campo Grande - MS, Brasil (Remoto / Híbrido / Presencial)" },
     { label: "Experiência", value: "2+ anos em Desenvolvimento Full Stack, Sustentação & QA" },
@@ -113,6 +113,7 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       "Playwright (E2E)",
       "Vitest (Unit & Integração)",
+      "Grafana k6 (Carga & Performance)",
       "Cypress (E2E)",
       "Selenium WebDriver",
       "Supertest (API)",
@@ -186,6 +187,18 @@ export const projects: Project[] = [
     ],
     code: "https://github.com/ArthurSkl/helpdesk-pro",
     demo: "https://helpdesk-pro-chi.vercel.app",
+  },
+  {
+    name: "Testes de Carga e Performance (Grafana k6)",
+    description:
+      "Suíte modular em JavaScript com Grafana k6 (Smoke, Load, Stress e Spike) para validar a API REST do HelpDesk Pro em CI no GitHub Actions. Os testes de estresse identificaram um deadlock real de connection pool no backend, zerado após correção transacional até 80 VUs e 172,19 req/s.",
+    stack: ["Grafana k6", "JavaScript", "GitHub Actions", "PostgreSQL"],
+    highlights: [
+      "Cenários Smoke, Load, Stress (80 VUs) e Spike (60 VUs)",
+      "Diagnóstico e validação pós-correção de deadlock no backend",
+      "Pipeline automatizado no GitHub Actions com resumo e gráficos",
+    ],
+    code: "https://github.com/ArthurSkl/testes-carga-performance-k6",
   },
   {
     name: "Plano de Qualidade - HelpDesk Pro",
@@ -265,8 +278,8 @@ export const journey: JourneyItem[] = [
     institution: "Projetos de Engenharia de Software & QA Automation",
     type: "work",
     description:
-      "Desenvolvimento de aplicações web full-stack (React, Next.js, TypeScript, Node.js, PostgreSQL RLS) e implementação de suítes de testes automatizados (Vitest, node:test, Supertest, Playwright, Cypress e Selenium) integradas em pipelines de CI/CD no GitHub Actions.",
-    tags: ["React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "Playwright", "Cypress", "Vitest"],
+      "Desenvolvimento de aplicações web full-stack (React, Next.js, TypeScript, Node.js, PostgreSQL RLS) e implementação de suítes de testes automatizados (Vitest, node:test, Supertest, Playwright, Cypress, Grafana k6 e Selenium) integradas em pipelines de CI/CD no GitHub Actions.",
+    tags: ["React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "Playwright", "Cypress", "Grafana k6", "Vitest"],
   },
   {
     period: "Out 2026 — Em andamento",
